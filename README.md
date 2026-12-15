@@ -11,3 +11,12 @@ python src/build.py src/template.html index.html
 
 Photography: free-licensed images from [Unsplash](https://unsplash.com/license), illustrative only.
 Open items to confirm with Loop are listed in the comment at the top of `index.html`.
+
+## Deploy
+
+Live at https://loop.britsyncuk.workers.dev (Cloudflare Workers static assets, config in `wrangler.jsonc`).
+
+```
+rm -rf dist && mkdir dist && cp -r index.html fonts dist/
+npx wrangler deploy
+```
